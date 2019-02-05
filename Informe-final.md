@@ -50,7 +50,8 @@ _Fig 2. El departamento Baja California pertenece al país de México._
 
 3. El siguiente script nos muestra como crear un nodo completo de un femicidio:
 
-`// Crear el pais
+```
+// Crear el pais
 CREATE (mexico:Pais { name: "Mexico" })
 // Crear la direccion
 CREATE (dir1:Lugar { name: "Calle 19 Poniente y 3ra Norte" })
@@ -92,7 +93,7 @@ CREATE (arm5:Arma { name: "Desconocida" })
 CREATE(lin1:Link{url:"http://www.eluniversal.com.mx/estados/asesinan-y-semientierran-mujer-en-villaflores-chiapas",fecha:"24/01/2018",texto_completo:"Asesinan y semientierran a mujer en Villaflores, Chiapas",palabras_clave:"Feminicidio, Chiapas",autor:"Fredy Martín Pérez",categoria_url:"Estados"})
 CREATE(lin2:Link{url:"https://alertachiapas.com/2018/02/07/detienen-a-sujeto-como-probable-responsable-de-feminicidio-en-villaflores/",fecha:"24/01/2019",texto_completo:"Detienen a sujeto como probable responsable de feminicio en Villaflores", palabras_clave:"",autor:"Alerta Chiapas",categoria_url:"Blog"})
 CREATE(lin3:Link{url:"https://alertachiapas.com/2018/02/25/vinculan-a-proceso-a-roberto-n-como-probable-responsable-de-feminicidio-en-villaflores/",fecha:"24/01/2018",texto_completo:"Vinculan a proceso a Roberto N como probable responsable de feminicidio en Villaflores",palabras_clave:"",autor:"Alerta Chiapas",categoria_url:"Blog"})
-`
+```
 
 4. Una vez hemos comprendido cómo ingresar un nodo y sus relaciones, procedemos a introducir el script completo para su ejecución, en el cual se ingresarán 10 femicidios diferentes.
 
