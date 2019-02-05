@@ -17,8 +17,8 @@ Pese a la no existencia de una definición formal, cuando hablamos de base datos
 
 ## Desarrollo
 
-En el presente bimestre, como parte del proceso de formación se ha impuesto trabajar con una base de datos sobre femicidios en el país de México, durante el mes de febrero. A la cual hemos rellenado con datos, reales recopilados de internet de fuentes confiables. A continuación, procedimos a normalizarla, ya que se encontraban todos los datos en una sola tabla, imposible para trabajar de forma correcta. 
-Una vez normalizada, hicimos el modelo relacional, un diagrama entidad-relación, para poder trabajar correctamente en MySQL.
+En el presente bimestre, como parte del proceso de formación se ha impuesto trabajar con una [base de datos](https://github.com/AndresRoman/BaseDeDatos/blob/master/Data_Feminicidios_Tablas.xlsx) sobre femicidios en el país de México, durante el mes de febrero. A la cual hemos rellenado con datos, reales recopilados de internet de fuentes confiables. A continuación, procedimos a normalizarla, ya que se encontraban todos los datos en una sola tabla, imposible para trabajar de forma correcta. 
+Una vez normalizada, hicimos el modelo relacional, un diagrama entidad-relación, para poder trabajar correctamente en [MySQL](https://github.com/AndresRoman/BaseDeDatos/blob/master/Script_base.sql).
 ![](https://github.com/AndresRoman/BaseDeDatos/blob/master/Images/ModeloBD2(3).png)
 
 _Gráfico 1. Modelo Entidad-Relación_
@@ -126,13 +126,13 @@ Repetimos este proceso para los diez documentos de feminicidios que vamos a inse
 
 _Fig 8. Tabla de documentos en MongoDB Compass._
 
-Esta colección de documentos también podemos obtenerlas en la shell de MongoDB con la sentencia db.Feminicidio.find( ), y aparecerán todos los documentos insertados.
+Esta [colección de documentos ](https://github.com/AndresRoman/BaseDeDatos/blob/master/Collections.json) también podemos obtenerlas en la shell de MongoDB con la sentencia db.Feminicidio.find( ), y aparecerán todos los documentos insertados.
 
 ![](https://github.com/AndresRoman/BaseDeDatos/blob/master/Images/pasted%20image%20(10).png)
 
 _Fig 9. Documentos en MongoDB (shell)._
 
-Por último, se puede realizar un análisis de todos los datos insertados mediante la IDE de MongoDB Compass que nos devuelve gráficas para poder realizar estudios sobre nuestros documentos.
+Por último, se puede realizar un [análisis](https://github.com/AndresRoman/BaseDeDatos/blob/master/Schema_Analysis.json) de todos los datos insertados mediante la IDE de MongoDB Compass que nos devuelve gráficas para poder realizar estudios sobre nuestros documentos.
 
 ![](https://github.com/AndresRoman/BaseDeDatos/blob/master/Images/pasted%20image%20(11).png)
 
@@ -147,6 +147,8 @@ _Fig 10. Análisis del esquema en MongoDB Compass._
 
 ## Anexos
 
+[Script completo para insertar nodos y relaciones en Neo4j](https://github.com/AndresRoman/BaseDeDatos/blob/master/DB.txt)
+
 ![](https://github.com/AndresRoman/BaseDeDatos/blob/master/Images/unnamed%20(12).png)
 
 _Fig 3. Grafo del femicidio 1._
@@ -155,7 +157,7 @@ _Fig 3. Grafo del femicidio 1._
 
 _Fig 4. Grafo completo de los 10 femicidios._
 
-[Script completo para insertar nodos y relaciones en Neo4j](https://github.com/AndresRoman/BaseDeDatos/blob/master/CNSP-V%C3%ADctimas-2018-1.pdf)
+
 
 
 
